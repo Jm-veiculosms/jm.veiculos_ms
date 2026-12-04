@@ -762,5 +762,25 @@
       "https://i.imgur.com/SiwPISh.jpg"
     ],
     "descricao": "Opcionais: Air Bag, Air Bags Laterais, Alarme, Ar Condicionado, Ar Quente, Assistente de Estacionamento, Central Multimídia, Computador de Bordo, Controle de Estabilidade ESP, Desembaçador Traseiro, Direção Hidráulica, Freios ABS, Isofix, Limp. e Desemb. Traseiro, Retrovisor Elétrico, Rodas, Trava Elétrica, Vidro Elétrico, Volante com Regulagem, Volante Multifuncional."
+  },
+  {
+    "id": 38,
+    "nome": "408 Allure 2.0 16v",
+    "marca": "Peugeot",
+    "ano": 2013,
+    "preco": 27900,
+    "km": 124000,
+    "combustivel": "Flex",
+    "cambio": "Manual",
+    "cor": "Preta",
+    "status": "disponível",
+    "imagens": [
+      "https://i.imgur.com/rDwxJay.jpg",
+      "https://i.imgur.com/CM72k3l.jpg",
+      "https://i.imgur.com/wuOtgPa.jpg",
+      "https://i.imgur.com/DWgSYws.jpg",
+      "https://i.imgur.com/EExdjc3.jpg"
+    ],
+    "descricao": "Opcionais: Abertura Automática Porta Malas, Air Bag, Air Bags Laterais, Alarme, Apoio de Braço Central, Ar Condicionado, Ar Digital, Ar Quente, Assistente de Estacionamento, Câmera de Ré, Central Multimídia, Computador de Bordo, Controle de Estabilidade ESP, Desembaçador Traseiro, Direção Elétrica, Encosto de Cabeça com Tela, Farol de Neblina, Freios ABS, Isofix, Limp. e Desemb. Traseiro, Repetidor Seta Retrovisor, Retrovisor Elétrico, Rodas, Vidro Elétrico, Volante com Regulagem, Volante Multifuncional."
   }
 ]
